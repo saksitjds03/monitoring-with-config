@@ -1,0 +1,45 @@
+{
+  "interval_seconds": 10,
+  "targets": [
+    {
+      "type": "ping",
+      "name": "Google DNS",
+      "value": "8.8.8.8"
+    },
+    {
+      "type": "ping",
+      "name": "Google Web",
+      "value": "google.com"
+    },
+    {
+      "type": "http",
+      "name": "Alert Service",
+      "value": "http://localhost:3003"
+    },
+    {
+      "type": "http",
+      "name": "Status Service",
+      "value": "http://localhost:3001"
+    },
+    {
+      "type": "http",
+      "name": "Health Service",
+      "value": "http://localhost:3002"
+    },
+    {
+      "type": "process",
+      "name": "Alert Process",
+      "value": "alert-notification-service"
+    },
+    {
+      "type": "process",
+      "name": "Status Process",
+      "value": "status-manager-service"
+    },
+    {
+      "type": "process",
+      "name": "Health Process",
+      "value": "health-monitoring-service"
+    }
+  ]
+}
